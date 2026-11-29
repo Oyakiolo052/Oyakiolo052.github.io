@@ -308,6 +308,34 @@ nav_order: 3
 
       </div>
 
+      <!-- Alyssa Amadora -->
+      <div class="research-collaborator-card">
+
+        <img
+          src="/assets/img/collaborators/Alyssa.jpeg"
+          alt="Portrait of Alyssa Amadora"
+          class="research-collaborator-photo"
+          loading="lazy"
+        >
+
+        <h3>Alyssa Amadora</h3>
+
+        <p class="research-affiliation">
+          University of Saskatchewan
+        </p>
+
+        <a
+          href="https://www.linkedin.com/in/biraj-saha-aronya-038499176/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="research-profile-link"
+        >
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          Website
+        </a>
+
+      </div>
+
     </div>
     <!-- END CURRENT COLLABORATORS -->
 
