@@ -325,7 +325,7 @@ nav_order: 3
         </p>
 
         <a
-          href="https://www.linkedin.com/in/biraj-saha-aronya-038499176/"
+          href="https://www.linkedin.com/in/alyssa-amadora-17b2b2220/"
           target="_blank"
           rel="noopener noreferrer"
           class="research-profile-link"
