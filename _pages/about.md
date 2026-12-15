@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>PhD in Computer Science</a>. Incoming PostDoctoral Fellow, Polytechnique Montréal, Canada.
+subtitle: <a href='#'>PhD in Computer Science</a>. PostDoctoral Fellow, Polytechnique Montréal, Canada.
 
 profile:
   align: right
