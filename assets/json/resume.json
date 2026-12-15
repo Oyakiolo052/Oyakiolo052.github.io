@@ -15,6 +15,15 @@
   },
   "work": [
     {
+      "name": "Department of Computer Engineering and Software Engineering, Polytechnique Montréal",
+      "position": "Postdoctoral Researcher",
+      "url": "https://www.polymtl.ca/gigl/en",
+      "startDate": "2026-12-01",
+      "endDate": "present",
+      "summary": "I work with Professor <a href='https://www.polymtl.ca/expertises/en/node/554' target='_blank'>Foutse Khomh</a> on the Integrated Reasoning and Inference for Safety (IRIS) project.",
+      "highlights": ["Accountable AI Agents", "AI-assisted Software Development", "Human Oversight", "Trustworthiness"]
+    },
+    {
       "name": "Department of Computer Science, University of Saskatchewan",
       "position": "Sessional Lecturer",
       "url": "https://www.cs.usask.ca/about/employment.php",
